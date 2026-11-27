@@ -1,0 +1,14 @@
+Archivo,Pieza,Espesor,Material,Cantidad,Medida exterior (mm),Barrenos
+Placa_lateral_portico_izq_3-8in_x1.dxf,Placa lateral pórtico izquierda,3/8 in,Acero A36,1,245 x 260,"4 x Ø9, 4 x Ø6.5, 2 x Ø7, 1 x Ø14, 1 x Ø12.5, 8 x Ø5.5"
+Placa_lateral_portico_der_3-8in_x1.dxf,Placa lateral pórtico derecha,3/8 in,Acero A36,1,245 x 260,"4 x Ø9, 4 x Ø6.5, 2 x Ø7, 1 x Ø14, 1 x Ø12.5, 8 x Ø5.5"
+Soporte_transmision_Y_izq_1-4in_x1.dxf,Soporte transmisión Y izquierda,1/4 in,Acero A36,1,165 x 130,"1 x Ø38.5, 1 x Ø14.5, 4 x Ø6.5, 4 x Ø5.5, 2 x Ø7"
+Soporte_transmision_Y_der_1-4in_x1.dxf,Soporte transmisión Y derecha,1/4 in,Acero A36,1,165 x 130,"1 x Ø38.5, 1 x Ø14.5, 4 x Ø6.5, 4 x Ø5.5, 2 x Ø7"
+Soporte_transmision_X_1-4in_x1.dxf,Soporte transmisión X,1/4 in,Acero A36,1,110 x 165,"1 x Ø38.5, 1 x Ø14.5, 4 x Ø6.5, 4 x Ø5.5, 2 x Ø7"
+Placa_trasera_transmision_X_1-4in_x1.dxf,Placa trasera transmisión X,1/4 in,Acero A36,1,110 x 165,"1 x Ø14.5, 4 x Ø6.5, 2 x Ø7"
+Placa_carro_X_1-4in_x1.dxf,Placa carro X,1/4 in,Acero A36,1,156.2 x 153.7,"16 x Ø5.5, 4 x Ø6.5"
+Placa_trasera_Z_1-4in_x1.dxf,Placa trasera eje Z,1/4 in,Acero A36,1,135 x 350,"12 x Ø4.5, 4 x Ø6.5"
+Placa_superior_motor_Z_1-4in_x1.dxf,Placa superior motor Z,1/4 in,Acero A36,1,135 x 88,"1 x Ø12, 4 x Ø5.5, 2 x Ø6.6"
+Placa_inferior_Z_1-4in_x1.dxf,Placa inferior eje Z,1/4 in,Acero A36,1,135 x 50,"1 x Ø9, 2 x Ø6.6"
+Placa_carro_Z_1-4in_x1.dxf,Placa carro Z,1/4 in,Acero A36,1,135 x 160,"16 x Ø4.5, 6 x Ø5.5"
+Tapa_extremo_larguero_1-4in_x4.dxf,Tapa extremo larguero,1/4 in,Acero A36,4,96.3 x 101.6,1 x Ø12.5
+Placa_base_pata_1-4in_x6.dxf,Placa base pata,1/4 in,Acero A36,6,100 x 100,1 x Ø17
