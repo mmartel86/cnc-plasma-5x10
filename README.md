@@ -5,7 +5,9 @@
 > Diseño completo en Fusion 360, planos de corte (DXF), lista de materiales y costeo verificado
 > con proveedores de un prototipo comercial de mesa de plasma.
 
-<!-- images/render_general.png -->
+![Mesa de plasma 5x10](images/01_general.png)
+
+![Pórtico y eje Z](images/04_portico_eje_z.png)
 
 ---
 
@@ -37,7 +39,11 @@
 | `dxf/` | Placas en DXF 1:1 + `Lista_de_corte.csv` (espesor, cantidad, barrenos) |
 | `docs/costeo.md` | Costeo por partida, supuestos, fuentes y la ruta de reducción de costo |
 | `images/` | Renders del modelo |
-| `cad/` | Exportación STEP del ensamble |
+| `cad/` | Ensamble completo en STEP (comprimido) |
+
+### Más vistas
+![Vista izquierda](images/02_general_izq.png)
+![Frente](images/03_frente.png)
 
 ### Estado
 Diseño y costeo terminados. Siguiente paso: cotizar corte de placas y construir el primer prototipo.
